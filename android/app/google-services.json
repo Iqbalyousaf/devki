@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489652340275",
+    "project_id": "devki-42a2c",
+    "storage_bucket": "devki-42a2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489652340275:android:20543e75477d8d46b68546",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtYbzrnGa7LyoCyjpq8rvKpnZ7q4TjWv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
